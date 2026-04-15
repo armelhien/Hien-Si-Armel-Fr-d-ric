@@ -1,0 +1,7 @@
+(Admin)
+Identifiant : admin
+Mot de passe : admin
+
+(Bibliothécaire)
+Identifiant : hien
+Mot de passe : Frédéric 
